@@ -1,0 +1,6 @@
+{
+  "name": "Enterprise Compliance RAG Engine",
+  "description": "An enterprise vector-based RAG application for cross-referencing regulatory documents against internal HR/compliance manuals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
